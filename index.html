@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Technology Career Programs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --canon-color: #0066cc;
+            --ge-color: #0483be;
+            --siemens-color: #009999;
+            --philips-color: #0c5ea8;
+            --varian-color: #7e3f98;
+            --stryker-color: #4b8bb3;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, #0066cc 0%, #0483be 50%, #009999 100%);
+        }
+        
+        .hero {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="200" viewBox="0 0 2000 200"><rect fill="%230066cc" width="2000" height="200"/><path fill="%23004899" d="M0 0L2000 200H0V0Z"/></svg>') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 4rem 0;
+            margin-bottom: 2rem;
+        }
+        
+        .program-card {
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .program-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+        
+        .card-header {
+            font-weight: 600;
+            color: white;
+        }
+        
+        .canon { background-color: var(--canon-color); }
+        .ge { background-color: var(--ge-color); }
+        .siemens { background-color: var(--siemens-color); }
+        .philips { background-color: var(--philips-color); }
+        .varian { background-color: var(--varian-color); }
+        .stryker { background-color: var(--stryker-color); }
+        
+        .company-logo {
+            max-height: 40px;
+            margin-right: 10px;
+        }
+        
+        .comparison-table th, .comparison-table td {
+            text-align: center;
+            vertical-align: middle;
+        }
+        
+        .comparison-table th:first-child, .comparison-table td:first-child {
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .nav-pills .nav-link.active {
+            background-color: #0066cc;
+            font-weight: 600;
+        }
+        
+        .nav-pills .nav-link {
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .program-details {
+            display: none;
+        }
+        
+        .program-details.active {
+            display: block;
+        }
+        
+        .feature-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .feature-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .feature-list li:before {
+            content: "•";
+            color: #0066cc;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .section-title {
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+        
+        .program-highlight {
+            border-left: 4px solid #0066cc;
+            padding-left: 15px;
+            margin: 20px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-briefcase-medical me-2"></i>MedTech Careers
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#internships">Internships</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#graduate">Graduate Programs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#comparison">Comparison</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#application">Application Tips</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Medical Technology Career Programs</h1>
+            <p class="lead">Explore internship and graduate opportunities at leading medical technology companies</p>
+            <a href="#internships" class="btn btn-light btn-lg mt-3">Explore Programs</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Internship Programs -->
+        <section id="internships" class="my-5">
+            <h2 class="section-title">Internship Programs</h2>
+            <p class="lead">Structured, research-focused opportunities in medical imaging and healthcare technology</p>
+            
+            <div class="row mt-4">
+                <!-- Canon -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="program-card card">
+                        <div class="card-header canon">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'><text x='20' y='35' font-family='Arial' font-size='20' fill='white'>Canon Medical</text></svg>" alt="Canon Medical" class="company-logo">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Research Internship Program</h5>
+                            <p class="card-text">Focused on AI, medical imaging, and image analysis in Edinburgh, EU.</p>
+                            <button class="btn btn-outline-primary btn-sm" onclick="showProgramDetails('canon-intern')">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- GE Healthcare -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="program-card card">
+                        <div class="card-header ge">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'><text x='20' y='35' font-family='Arial' font-size='20' fill='white'>GE Healthcare</text></svg>" alt="GE Healthcare" class="company-logo">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Internships & Co-ops</h5>
+                            <p class="card-text">Integrated with Edison AI platform. Global opportunities available.</p>
+                            <button class="btn btn-outline-primary btn-sm" onclick="showProgramDetails('ge-intern')">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Siemens -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="program-card card">
+                        <div class="card-header siemens">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'><text x='20' y='35' font-family='Arial' font-size='20' fill='white'>Siemens Healthineers</text></svg>" alt="Siemens Healthineers" class="company-logo">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Internship Program</h5>
+                            <p class="card-text">Global reach with focus on teamplay digital health platform and AI.</p>
+                            <button class="btn btn-outline-primary btn-sm" onclick="showProgramDetails('siemens-intern')">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Philips -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="program-card card">
+                        <div class="card-header philips">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'><text x='20' y='35' font-family='Arial' font-size='20' fill='white'>Philips</text></svg>" alt="Philips" class="company-logo">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Research Internships</h5>
+                            <p class="card-text">Research-driven opportunities in image processing, AI/ML, and more.</p>
+                            <button class="btn btn-outline-primary btn-sm" onclick="showProgramDetails('philips-intern')">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Other Companies -->
+            <h3 class="mt-5 mb-3">Other Notable Internship Programs</h3>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <div class="card program-card">
+                        <div class="card-header varian">
+                            <h5 class="mb-0">Varian Medical Systems</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Focus on medical physics, software development for treatment planning, and machine learning for cancer care.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card program-card">
+                        <div class="card-header stryker">
+                            <h5 class="mb-0">Zimmer Biomet / Stryker</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Biomedical Engineering, Mechanical Engineering, and Robotics internships focused on surgery and implants.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Program Details -->
+            <div id="program-details" class="mt-5">
+                <!-- Canon Details -->
+                <div id="canon-intern" class="program-details">
+                    <div class="card">
+                        <div class="card-header canon text-white">
+                            <h4>Canon Medical Research Europe - Internship Program</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Focus Areas:</h5>
+                            <ul class="feature-list">
+                                <li>AI and Machine Learning</li>
+                                <li>Medical Imaging</li>
+                                <li>Image Analysis</li>
+                            </ul>
+                            
+                            <h5>Key Characteristics:</h5>
+                            <ul class="feature-list">
+                                <li>Heavily research-oriented</li>
+                                <li>Primarily located in Edinburgh, EU</li>
+                                <li>Ideal for MSc/PhD in CS, Engineering, Physics</li>
+                                <li>Path to research scientist or developer roles</li>
+                            </ul>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Visit the Canon Medical Research Europe careers website directly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- GE Details -->
+                <div id="ge-intern" class="program-details">
+                    <div class="card">
+                        <div class="card-header ge text-white">
+                            <h4>GE Healthcare - Internships & Co-ops</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Focus Areas:</h5>
+                            <ul class="feature-list">
+                                <li>Software Engineering (AI/ML, imaging)</li>
+                                <li>Biomedical Engineering</li>
+                                <li>Data Science</li>
+                                <li>Digital Product Management</li>
+                            </ul>
+                            
+                            <h5>Key Characteristics:</h5>
+                            <ul class="feature-list">
+                                <li>Real-world projects on actual product development</li>
+                                <li>Strong mentorship program</li>
+                                <li>Path to full-time through Edison Program or DTLP</li>
+                                <li>Global opportunities (US, EU, India)</li>
+                            </ul>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Visit the <a href="https://jobs.gecareers.com/healthcare/global/en" target="_blank">GE Careers website</a> and filter by "Intern/Co-op"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Siemens Details -->
+                <div id="siemens-intern" class="program-details">
+                    <div class="card">
+                        <div class="card-header siemens text-white">
+                            <h4>Siemens Healthineers - Internship Program</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Focus Areas:</h5>
+                            <ul class="feature-list">
+                                <li>Software Development (teamplay platform)</li>
+                                <li>Algorithm Research</li>
+                                <li>Mechatronics</li>
+                                <li>Application Development</li>
+                            </ul>
+                            
+                            <h5>Key Characteristics:</h5>
+                            <ul class="feature-list">
+                                <li>Global reach (US, Germany, India, China)</li>
+                                <li>Innovation culture with cutting-edge tech</li>
+                                <li>Student-specific programs like "BEST" exchange program</li>
+                                <li>Mix of R&D and business focus</li>
+                            </ul>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Use the <a href="https://www.siemens-healthineers.com/en-us/careers" target="_blank">Siemens Healthineers career portal</a> and filter for "Students" or "Internship"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Philips Details -->
+                <div id="philips-intern" class="program-details">
+                    <div class="card">
+                        <div class="card-header philips text-white">
+                            <h4>Philips - Internship Program</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Focus Areas:</h5>
+                            <ul class="feature-list">
+                                <li>Image Processing</li>
+                                <li>AI/ML and Bioinformatics</li>
+                                <li>Ultrasound/MR/CT Physics</li>
+                                <li>Software Engineering</li>
+                                <li>UX Design for healthcare</li>
+                            </ul>
+                            
+                            <h5>Key Characteristics:</h5>
+                            <ul class="feature-list">
+                                <li>Research-driven with publishable research focus</li>
+                                <li>Holistic health focus (diagnostic to personal health)</li>
+                                <li>University collaborations</li>
+                                <li>Global labs (Netherlands, India, US)</li>
+                            </ul>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Search the <a href="https://www.careers.philips.com/global/en/students" target="_blank">Philips career site</a> for "Intern" or "University"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Graduate Programs -->
+        <section id="graduate" class="my-5 py-4">
+            <h2 class="section-title">Graduate Programs</h2>
+            <p class="lead">Structured entry-points for MSc and PhD graduates into corporate R&D</p>
+            
+            <ul class="nav nav-pills mb-3" id="graduateTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="canon-grad-tab" data-bs-toggle="pill" data-bs-target="#canon-grad" type="button" role="tab">Canon Medical</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="ge-grad-tab" data-bs-toggle="pill" data-bs-target="#ge-grad" type="button" role="tab">GE Healthcare</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="siemens-grad-tab" data-bs-toggle="pill" data-bs-target="#siemens-grad" type="button" role="tab">Siemens Healthineers</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="philips-grad-tab" data-bs-toggle="pill" data-bs-target="#philips-grad" type="button" role="tab">Philips</button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="graduateTabContent">
+                <!-- Canon Graduate -->
+                <div class="tab-pane fade show active" id="canon-grad" role="tabpanel">
+                    <div class="card">
+                        <div class="card-header canon text-white">
+                            <h4>Canon Medical - Graduate Programme</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Target Audience:</h5>
+                            <p>MSc/PhD graduates looking for research scientist careers</p>
+                            
+                            <h5>Structure:</h5>
+                            <ul class="feature-list">
+                                <li>Project-based in one research center</li>
+                                <li>Deep dive into AI/imaging research</li>
+                                <li>Duration: Likely 1-2 years</li>
+                            </ul>
+                            
+                            <h5>Focus:</h5>
+                            <p>Deep research focus within one elite team</p>
+                            
+                            <h5>Ideal For:</h5>
+                            <p>Graduates who want a research scientist career path</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- GE Graduate -->
+                <div class="tab-pane fade" id="ge-grad" role="tabpanel">
+                    <div class="card">
+                        <div class="card-header ge text-white">
+                            <h4>GE Healthcare - Edison Engineering Development Program (EEDP)</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Target Audience:</h5>
+                            <p>Bachelor's or Master's degree in Engineering, CS, Physics, Mathematics</p>
+                            
+                            <h5>Structure:</h5>
+                            <ul class="feature-list">
+                                <li>2-year rotational program</li>
+                                <li>3-4 assignments across business units</li>
+                                <li>Formal coursework in engineering and leadership</li>
+                                <li>Mentorship from senior engineers</li>
+                            </ul>
+                            
+                            <h5>Focus:</h5>
+                            <p>Hands-on engineering, product development, and problem-solving</p>
+                            
+                            <h5>Ideal For:</h5>
+                            <p>Graduates who want hands-on engineering careers with technical mastery</p>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Visit the <a href="https://jobs.gecareers.com/healthcare/global/en/edison" target="_blank">GE Careers page</a> and filter for "Edison"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Siemens Graduate -->
+                <div class="tab-pane fade" id="siemens-grad" role="tabpanel">
+                    <div class="card">
+                        <div class="card-header siemens text-white">
+                            <h4>Siemens Healthineers Graduate Program (SHGP)</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Target Audience:</h5>
+                            <p>Master's graduates and recent PhDs in Engineering, Natural Sciences, Data Science, IT, Business</p>
+                            
+                            <h5>Structure:</h5>
+                            <ul class="feature-list">
+                                <li>18-24 month program</li>
+                                <li>International rotations (2-3 assignments in different countries)</li>
+                                <li>Assignments in R&D, product management, marketing</li>
+                                <li>Dedicated curriculum for professional skills</li>
+                            </ul>
+                            
+                            <h5>Focus:</h5>
+                            <p>Developing future leaders with global business perspective</p>
+                            
+                            <h5>Ideal For:</h5>
+                            <p>Graduates seeking global, business-oriented careers</p>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Visit the <a href="https://www.siemens-healthineers.com/en-us/careers/students" target="_blank">Siemens Healthineers careers page</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Philips Graduate -->
+                <div class="tab-pane fade" id="philips-grad" role="tabpanel">
+                    <div class="card">
+                        <div class="card-header philips text-white">
+                            <h4>Philips University Graduate Program</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5>Target Audience:</h5>
+                            <p>Master's or PhD graduates in Software Engineering, Data Science, Hardware Engineering, Design, Business</p>
+                            
+                            <h5>Structure:</h5>
+                            <ul class="feature-list">
+                                <li>2-year program with 3 assignments</li>
+                                <li>International rotations across business units and functions</li>
+                                <li>Intensive training sessions on leadership and business</li>
+                                <li>Strong cohort model for networking</li>
+                            </ul>
+                            
+                            <h5>Focus:</h5>
+                            <p>Creating well-rounded future leaders with strong business acumen</p>
+                            
+                            <h5>Ideal For:</h5>
+                            <p>Graduates seeking broad, leadership-oriented careers</p>
+                            
+                            <div class="program-highlight">
+                                <h5><i class="fas fa-link me-2"></i>How to Find:</h5>
+                                <p>Visit the <a href="https://www.careers.philips.com/global/en/graduates" target="_blank">Philips Careers page</a> for graduate opportunities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Comparison Section -->
+        <section id="comparison" class="my-5 py-4">
+            <h2 class="section-title">Program Comparison</h2>
+            
+            <ul class="nav nav-pills mb-3" id="comparisonTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="intern-comparison-tab" data-bs-toggle="pill" data-bs-target="#intern-comparison" type="button" role="tab">Internship Programs</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="grad-comparison-tab" data-bs-toggle="pill" data-bs-target="#grad-comparison" type="button" role="tab">Graduate Programs</button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="comparisonTabContent">
+                <!-- Internship Comparison -->
+                <div class="tab-pane fade show active" id="intern-comparison" role="tabpanel">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover comparison-table">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>Canon Medical</th>
+                                    <th>GE Healthcare</th>
+                                    <th>Siemens Healthineers</th>
+                                    <th>Philips</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Program Focus</td>
+                                    <td>Heavily Research-Oriented</td>
+                                    <td>Mix of R&D and Business</td>
+                                    <td>Mix of R&D and Business</td>
+                                    <td>Heavily Research-Oriented</td>
+                                </tr>
+                                <tr>
+                                    <td>Key Technology Areas</td>
+                                    <td>AI, Medical Imaging, Image Analysis</td>
+                                    <td>Edison AI, Imaging, Digital</td>
+                                    <td>teamplay platform, AI, Imaging</td>
+                                    <td>AI, Imaging, Personal Health</td>
+                                </tr>
+                                <tr>
+                                    <td>Typical Intern Profile</td>
+                                    <td>MSc/PhD in CS, Engineering, Physics</td>
+                                    <td>BSc/MSc/PhD in relevant fields</td>
+                                    <td>BSc/MSc/PhD in relevant fields</td>
+                                    <td>MSc/PhD in CS, Engineering, Physics</td>
+                                </tr>
+                                <tr>
+                                    <td>Global Availability</td>
+                                    <td>Primarily EU (Edinburgh)</td>
+                                    <td>Global (US, EU, India)</td>
+                                    <td>Global (US, Germany, India, China)</td>
+                                    <td>Global (Netherlands, India, US)</td>
+                                </tr>
+                                <tr>
+                                    <td>Potential Career Path</td>
+                                    <td>Research Scientist, Developer</td>
+                                    <td>Edison Program, Engineering Roles</td>
+                                    <td>R&D Roles, Graduate Programs</td>
+                                    <td>Research Scientist, Developer</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Graduate Comparison -->
+                <div class="tab-pane fade" id="grad-comparison" role="tabpanel">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover comparison-table">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>Canon Medical</th>
+                                    <th>GE Healthcare</th>
+                                    <th>Siemens Healthineers</th>
+                                    <th>Philips</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Program Name</td>
+                                    <td>Graduate Programme</td>
+                                    <td>Edison Engineering Development Program</td>
+                                    <td>Siemens Healthineers Graduate Program</td>
+                                    <td>University Graduate Program</td>
+                                </tr>
+                                <tr>
+                                    <td>Primary Focus</td>
+                                    <td>Deep Dive in R&D</td>
+                                    <td>Technical Engineering Leadership</td>
+                                    <td>Broad Business & Technical Leadership</td>
+                                    <td>General Leadership & Business Acumen</td>
+                                </tr>
+                                <tr>
+                                    <td>Structure</td>
+                                    <td>Project-based in one research center</td>
+                                    <td>Rotational within technical domains</td>
+                                    <td>International Rotations (2-3 countries)</td>
+                                    <td>International Rotations (3 assignments)</td>
+                                </tr>
+                                <tr>
+                                    <td>Ideal For</td>
+                                    <td>Research scientist career</td>
+                                    <td>Hands-on engineering career</td>
+                                    <td>Global, business-oriented career</td>
+                                    <td>Broad, leadership-oriented career</td>
+                                </tr>
+                                <tr>
+                                    <td>Duration</td>
+                                    <td>1-2 years (likely)</td>
+                                    <td>2 years</td>
+                                    <td>18-24 months</td>
+                                    <td>2 years</td>
+                                </tr>
+                                <tr>
+                                    <td>Key Differentiator</td>
+                                    <td>AI/imaging research in one elite team</td>
+                                    <td>Deep technical mastery</td>
+                                    <td>International experience</td>
+                                    <td>Strong cohort model</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Application Tips -->
+        <section id="application" class="my-5 py-4">
+            <h2 class="section-title">Application Tips</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h5>For Internships</h5>
+                        </div>
+                        <div class="card-body">
+                            <ol class="feature-list">
+                                <li>Go directly to company career pages and use keywords like "Intern," "Co-op," "Student"</li>
+                                <li>Use LinkedIn to filter job searches by company and "Internship" title</li>
+                                <li>Attend university career fairs where these companies recruit</li>
+                                <li>Network with current employees or former interns on LinkedIn</li>
+                                <li>Tailor your application to highlight relevant projects and skills</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-header bg-success text-white">
+                            <h5>For Graduate Programs</h5>
+                        </div>
+                        <div class="card-body">
+                            <ol class="feature-list">
+                                <li>Understand the difference between deep research and rotational programs</li>
+                                <li>Start early - applications often open almost a year in advance</li>
+                                <li>Highlight projects, thesis work, and publications in your application</li>
+                                <li>Prepare for both technical and behavioral interviews (use STAR method)</li>
+                                <li>Leverage LinkedIn to connect with current program participants</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="alert alert-info mt-4">
+                <h5><i class="fas fa-lightbulb me-2"></i>Pro Tip:</h5>
+                <p class="mb-0">Your best choice depends on your specific technical interest (e.g., MRI vs. surgery robots vs. AI analytics) and geographic preference. Research each company's focus areas to find the best fit for your skills and career goals.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Medical Technology Career Programs</h5>
+                    <p>Explore opportunities in the healthcare technology sector</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Designed for educational purposes</p>
+                    <p>&copy; 2023 MedTech Career Explorer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Function to show program details
+        function showProgramDetails(programId) {
+            // Hide all program details first
+            var allDetails = document.querySelectorAll('.program-details');
+            allDetails.forEach(function(detail) {
+                detail.style.display = 'none';
+            });
+            
+            // Show the selected program details
+            var selectedDetail = document.getElementById(programId);
+            if (selectedDetail) {
+                selectedDetail.style.display = 'block';
+                
+                // Scroll to the details section
+                selectedDetail.scrollIntoView({behavior: 'smooth'});
+            }
+        }
+        
+        // Initialize the page with the first program details hidden
+        document.addEventListener('DOMContentLoaded', function() {
+            // Hide all program details initially
+            var allDetails = document.querySelectorAll('.program-details');
+            allDetails.forEach(function(detail) {
+                detail.style.display = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
